@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Brew | Premium Coffee Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>Artisan Brew</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Welcome to Artisan Brew</span>
+            <h1 class="hero-title">Experience the Perfect <span class="highlight">Coffee</span></h1>
+            <p class="hero-text">Discover our handcrafted blends, roasted to perfection by master roasters. Every cup tells a story of passion and precision.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary">View Menu</a>
+                <a href="about.html" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#featured" class="scroll-link">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Coffee Section -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What We Offer</span>
+                <h2 class="section-title">Featured Coffees</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Espresso">
+                        <div class="featured-badge">Bestseller</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Classic Espresso</h3>
+                        <p>Rich, bold, and perfectly balanced. Our signature espresso blend delivers an intense experience.</p>
+                        <div class="featured-price">$3.50</div>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop" alt="Cappuccino">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Creamy Cappuccino</h3>
+                        <p>Espresso with steamed milk foam, creating a perfectly balanced and velvety delight.</p>
+                        <div class="featured-price">$4.50</div>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Latte">
+                        <div class="featured-badge">Popular</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Artisan Latte</h3>
+                        <p>Smooth espresso blended with creamy steamed milk, finished with delicate latte art.</p>
+                        <div class="featured-price">$4.75</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Drinks Section -->
+    <section class="popular-drinks">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Customer Favorites</span>
+                <h2 class="section-title">Popular Drinks</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="popular-grid">
+                <div class="popular-item">
+                    <div class="popular-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Americano</h3>
+                    <p>Espresso with hot water</p>
+                    <span class="popular-price">$3.00</span>
+                </div>
+                <div class="popular-item">
+                    <div class="popular-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Mocha</h3>
+                    <p>Espresso with chocolate</p>
+                    <span class="popular-price">$5.00</span>
+                </div>
+                <div class="popular-item">
+                    <div class="popular-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <h3>Cold Brew</h3>
+                    <p>Smooth & refreshing</p>
+                    <span class="popular-price">$4.25</span>
+                </div>
+                <div class="popular-item">
+                    <div class="popular-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Matcha Latte</h3>
+                    <p>Premium green tea</p>
+                    <span class="popular-price">$5.50</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best coffee I've ever had! The atmosphere is amazing and the staff is incredibly friendly. This has become my morning ritual."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="Customer">
+                        <div>
+                            <h4>James Wilson</h4>
+                            <span>Coffee Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely love the Artisan Latte! The latte art is always beautiful and the taste is perfect. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=face" alt="Customer">
+                        <div>
+                            <h4>Sarah Mitchell</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Great place to work remotely! Excellent WiFi, comfortable seating, and the cold brew is to die for. My new favorite spot!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop&crop=face" alt="Customer">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span>Remote Worker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Taste the Difference?</h2>
+                <p>Visit us today and experience the finest coffee in town. Book a table or order online!</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Book a Table</a>
+                    <a href="menu.html" class="btn btn-outline">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-mug-hot"></i>
+                        <span>Artisan Brew</span>
+                    </a>
+                    <p>Bringing you the finest coffee experience since 2015. Every cup is crafted with passion and precision.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li><span>Monday - Friday</span><span>7:00 AM - 9:00 PM</span></li>
+                        <li><span>Saturday</span><span>8:00 AM - 10:00 PM</span></li>
+                        <li><span>Sunday</span><span>8:00 AM - 8:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Brew City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@artisanbrew.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artisan Brew. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+</html>

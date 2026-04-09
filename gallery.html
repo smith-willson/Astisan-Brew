@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Artisan Brew</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>Artisan Brew</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Our Gallery</h1>
+            <p>Experience the beauty of coffee through our lens</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="space">Our Space</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=400&fit=crop" alt="Coffee art">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-coffee"></i>
+                            <h3>Artisan Latte</h3>
+                            <p>Our signature latte art</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="space">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=400&fit=crop" alt="Coffee shop interior">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-store"></i>
+                            <h3>Cozy Interior</h3>
+                            <p>Our welcoming space</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=400&fit=crop" alt="Espresso machine">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-machine"></i>
+                            <h3>Premium Espresso</h3>
+                            <p>Perfect extraction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&h=400&fit=crop" alt="Croissants">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-utensils"></i>
+                            <h3>Fresh Pastries</h3>
+                            <p>Baked daily</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=400&fit=crop" alt="Latte art">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-paint-brush"></i>
+                            <h3>Latte Art</h3>
+                            <p>Crafted with care</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="space">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Modern cafe">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-building"></i>
+                            <h3>Modern Space</h3>
+                            <p>Designed for comfort</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1545127398-14699f92334b?w=600&h=400&fit=crop" alt="Coffee tasting">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-glass-cheers"></i>
+                            <h3>Coffee Tasting</h3>
+                            <p>Weekly events</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=600&h=400&fit=crop" alt="Pour over">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-hand-holding-water"></i>
+                            <h3>Pour Over</h3>
+                            <p>Manual brewing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&h=400&fit=crop" alt="Desserts">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-birthday-cake"></i>
+                            <h3>Sweet Treats</h3>
+                            <p>Homemade desserts</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="space">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=600&h=400&fit=crop" alt="Outdoor seating">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-sun"></i>
+                            <h3>Patio Seating</h3>
+                            <p>Al fresco dining</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=400&fit=crop" alt="Cold brew">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-snowflake"></i>
+                            <h3>Cold Brew</h3>
+                            <p>Refreshing choice</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=400&fit=crop" alt="Barista workshop">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <h3>Barista Workshop</h3>
+                            <p>Learn from experts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Section -->
+    <section class="instagram-feed">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Follow Us</span>
+                <h2 class="section-title">@ArtisanBrew</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="instagram-grid">
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=200&h=200&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&h=200&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200&h=200&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=200&h=200&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#" class="instagram-item">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=200&h=200&fit=crop" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Lightbox image" class="lightbox-img">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-mug-hot"></i>
+                        <span>Artisan Brew</span>
+                    </a>
+                    <p>Bringing you the finest coffee experience since 2015. Every cup is crafted with passion and precision.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li><span>Monday - Friday</span><span>7:00 AM - 9:00 PM</span></li>
+                        <li><span>Saturday</span><span>8:00 AM - 10:00 PM</span></li>
+                        <li><span>Sunday</span><span>8:00 AM - 8:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Brew City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@artisanbrew.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artisan Brew. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/gallery.js"></script>
+</body>
+</html>
